@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "name": "Carrot",
+    "body": "A root vegetable, usually orange in color, rich in beta-carotene."
+  },
+  {
+    "id": 2,
+    "name": "Spinach",
+    "body": "A leafy green vegetable high in iron and vitamins."
+  },
+  {
+    "id": 3,
+    "name": "Tomato",
+    "body": "A red, juicy fruit often used as a vegetable in cooking."
+  }
+]
